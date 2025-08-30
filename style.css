@@ -1,0 +1,513 @@
+/* * {
+    padding: 0%;
+    margin: 0%;
+} */
+/* <!-- navbar section start --> */
+nav {
+    height: 10%;
+    width: 100%;
+
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    position: relative;
+}
+
+.li1 {
+    display: block;
+    position: absolute;
+    left: 50%;
+    font-size: 120%;
+    text-transform: capitalize;
+    color: white;
+    color: #198754;
+}
+
+.li2 {
+    display: block;
+    position: absolute;
+    left: 60%;
+    font-size: 120%;
+    text-transform: capitalize;
+    color: #198754;
+}
+
+.li3 {
+    display: block;
+    position: absolute;
+    left: 75%;
+    font-size: 120%;
+    text-transform: capitalize;
+    color: white;
+    color: #198754;
+}
+
+.li1:hover,
+.li2:hover,
+.li3:hover {
+    background-color: #198754;
+    ;
+    color: white;
+    padding: 0.5%;
+    border-radius: 5%;
+
+}
+
+.help {
+    position: absolute;
+    right: 5%;
+    padding: 1%;
+    background-color: #198754;
+    color: white;
+    border: none;
+
+}
+
+.help:hover {
+    background-color: white;
+    color: #198754;
+    border-color: #198754;
+    font-weight: bold;
+}
+
+.logo {
+    margin-left: 5%;
+    font-size: 150%;
+}
+
+/* <!-- navbar section end --> */
+
+
+/* <!-- main section start  */
+.main {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(215, 216, 216);
+}
+
+.box1 {
+    margin-top: 5%;
+    margin-left: 5%;
+    position: relative;
+}
+
+.h1 {
+    font-size: 350%;
+}
+
+.p1 {
+    font-size: 150%;
+}
+
+.DOWNLOAD1 {
+    color: white;
+    background-color: black;
+    padding-left: 12%;
+    padding-right: 12%;
+    padding-bottom: 4%;
+    padding-top: 4%;
+    text-decoration: none;
+    font-size: 100%;
+    border: none;
+}
+
+.img2 {
+    position: absolute;
+    left: 3%;
+    top: 79%;
+    align-items: center;
+
+}
+
+.DOWNLOAD2 {
+    color: white;
+    background-color: black;
+    padding-left: 12%;
+    padding-right: 12%;
+    padding-bottom: 4%;
+    padding-top: 4%;
+    text-decoration: none;
+    font-size: 100%;
+    margin-left: 5%;
+    border: none;
+
+}
+
+.img3 {
+    position: absolute;
+    left: 46%;
+    top: 79%;
+    align-items: center;
+
+}
+
+.DOWNLOAD1:hover {
+    background-color: #198754;
+    color: white;
+}
+
+.DOWNLOAD2:hover {
+    background-color: #198754;
+    color: white;
+}
+
+.box2 {
+    height: 180px;
+    width: 100%;
+    background-color: #198754;
+    position: relative;
+
+}
+
+h2 {
+    position: absolute;
+    top: 40px;
+    left: 65px;
+
+    text-transform: capitalize;
+    font-size: 27px;
+}
+
+input {
+    position: absolute;
+    top: 70px;
+    left: 35%;
+    padding-left: 120px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-right: 120px;
+}
+
+.apply {
+    position: absolute;
+    top: 70px;
+    left: 67%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-weight: bolder;
+}
+
+.apply:hover {
+    background-color: white;
+    color: #198754;
+    border: none;
+}
+
+.h3 {
+    position: absolute;
+
+    font-size: 100px;
+    left: 300px;
+    text-transform: capitalize;
+}
+
+span {
+    color: #198754;
+    text-transform: capitalize;
+}
+
+.p2 {
+    position: absolute;
+    top: 180px;
+    left: 70px;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+/* <!-- main section end */
+
+/* <!-- tere work section start --> */
+.section {
+    display: flex;
+    position: relative;
+}
+
+.img5 {
+    position: absolute;
+    top: 300px;
+    left: 35%;
+    height: 400px;
+    width: 400px;
+}
+
+.sec-img-1 {
+    position: absolute;
+    top: 290px;
+    height: 75px;
+    width: 75px;
+    left: 65px;
+}
+
+.sec1 {
+    position: relative;
+}
+
+.sec-h1 {
+    position: absolute;
+    top: 350px;
+    text-transform: capitalize;
+}
+
+.sec-p4 {
+    position: absolute;
+    top: 390px;
+    left: 65px;
+    text-transform: capitalize;
+}
+
+.sec-img-2 {
+    position: absolute;
+    top: 590px;
+    height: 75px;
+    width: 75px;
+    left: 65px;
+}
+
+.sec-h2 {
+    position: absolute;
+    top: 650px;
+    text-transform: capitalize;
+}
+
+.sec-p2 {
+    position: absolute;
+    top: 700px;
+    left: 65px;
+    text-transform: capitalize;
+}
+
+.sec-img-3 {
+    position: absolute;
+    top: 290px;
+    height: 75px;
+    width: 75px;
+    left: 920px;
+}
+
+
+
+.sec-h3 {
+    position: absolute;
+    top: 350px;
+    text-transform: capitalize;
+    left: 920px;
+}
+
+.sec-p4 {
+    position: absolute;
+    top: 395px;
+    left: 65px;
+    text-transform: capitalize;
+}
+
+.sec-img-4 {
+    position: absolute;
+    top: 590px;
+    height: 75px;
+    width: 75px;
+    left: 920px;
+}
+
+.sec-h4 {
+    position: absolute;
+    top: 650px;
+    text-transform: capitalize;
+    left: 920px;
+}
+
+.sec-p3 {
+    position: absolute;
+    top: 700px;
+    left: 920px;
+    text-transform: capitalize;
+}
+
+.sec-p1 {
+    margin-left: 920px;
+    margin-top: 420px;
+
+}
+
+/* <!-- tere work section end --> */
+
+
+/* <!-- tere benifit section start --> */
+.h4 {
+    margin-top: 480px;
+    margin-left: 360px;
+    font-size: 100px;
+    text-transform: capitalize;
+}
+
+.last1 {
+    position: relative;
+
+}
+
+.last-img1 {
+    position: absolute;
+    left: 800px;
+    top: 30px;
+}
+
+.last-h1 {
+    position: absolute;
+    top: 40px;
+    left: 140px;
+    font-size: 50px;
+
+}
+
+.last-p1 {
+    position: absolute;
+    top: 200px;
+    left: 140px;
+    font-size: 20px;
+}
+
+
+.last2 {
+    position: relative;
+}
+
+.last2-img1 {
+    position: absolute;
+    left: 140px;
+    top: 400px;
+}
+
+.last2-h1 {
+    position: absolute;
+    left: 800px;
+    top: 420px;
+    font-size: 50px;
+
+}
+
+.last2-p1 {
+    position: absolute;
+    left: 800px;
+    top: 500px;
+    font-size: 20px;
+}
+
+.last3 {
+    position: relative;
+
+}
+
+.last3-img1 {
+    position: absolute;
+    left: 800px;
+    top: 720px;
+}
+
+.last3-h1 {
+    left: 140px;
+    top: 730px;
+    position: absolute;
+    font-size: 50px;
+}
+
+.last3-p1 {
+    position: absolute;
+    top: 880px;
+    left: 140px;
+    font-size: 20px;
+
+}
+
+/* <!-- tere benifit section end --> */
+
+/* <!-- footer section start --> */
+footer {
+    display: flex;
+    margin-top: 1200px;
+    align-items: center;
+}
+
+.footer-img1 {
+    position: absolute;
+    left: 140px;
+
+}
+
+.footer-p1 {
+    position: absolute;
+    left: 350px;
+}
+
+.footer-p2 {
+    position: absolute;
+    left: 550px;
+}
+
+.footer-button1 {
+    position: absolute;
+    left: 800px;
+    color: white;
+    background-color: black;
+    padding-left: 50px;
+    padding-right: 40px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-decoration: none;
+    text-align: end;
+    border: none;
+
+
+}
+
+.footer-img2 {
+    position: absolute;
+    left: 805px;
+
+}
+
+.footer-button2 {
+    position: absolute;
+    left: 1000px;
+    color: white;
+    background-color: black;
+    padding-left: 50px;
+    padding-right: 40px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-decoration: none;
+    text-align: end;
+    border: none;
+
+}
+
+.footer-img3 {
+    position: absolute;
+    left: 1005px;
+}
+
+.footer-button1:hover {
+    background-color: #198754;
+}
+
+.footer-button2:hover {
+    background-color: #198754;
+}
+
+samp {
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+/* <!-- footer section end --> */
+    
